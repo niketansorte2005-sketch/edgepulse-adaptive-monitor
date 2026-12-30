@@ -1,5 +1,9 @@
 # EdgePulse Adaptive Monitor
 
+[![Host tests](https://github.com/niketansorte2005-sketch/edgepulse-adaptive-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/niketansorte2005-sketch/edgepulse-adaptive-monitor/actions/workflows/ci.yml)
+
+[Verified GitHub Actions run](https://github.com/niketansorte2005-sketch/edgepulse-adaptive-monitor/actions/runs/52763967429) · Workflow runs the repository's documented host tests and demo.
+
 **A lightweight, explainable edge-vibration event monitor for small industrial and laboratory equipment.** EdgePulse learns a normal vibration baseline on a microcontroller, detects sustained deviation using fixed-point processing and hysteresis, then sends compact JSON telemetry to a Python reporting tool.
 
 This project was developed from scratch with AI assistance for an electronics/embedded learning portfolio. It is a prototype, not a calibrated vibration instrument, industrial safety device, or production predictive-maintenance solution.
@@ -46,6 +50,17 @@ The demo produces 27 deterministic windows: 8 calibration, 6 normal, 7 high-vibr
 | Incident | Windows 16–23; recovered |
 
 Inspect `build/report.json` for the incident details.
+
+## Recorded demo results
+
+![Plot of actual simulated feature values, thresholds and alert window](docs/demo/telemetry-demo.png)
+
+*Chart generated from the 27 JSON-lines records produced by the deterministic host simulator. The alert stayed active during windows 16–23 and recovered after the required calm windows.*
+
+- [Recorded synthetic telemetry](docs/demo/telemetry-synthetic.jsonl)
+- [Recorded JSON incident report](docs/demo/report.json)
+
+Reproduce with `make demo`. The graph is based on simulator data, not a physical accelerometer recording.
 
 ## Architecture
 

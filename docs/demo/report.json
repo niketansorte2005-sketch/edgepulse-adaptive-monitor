@@ -1,0 +1,17 @@
+{
+  "observed_windows": 27,
+  "missing_windows": 0,
+  "calibration_windows": 8,
+  "alert_windows": 8,
+  "mean_feature": 20.407,
+  "peak_feature": 55,
+  "incidents": [
+    {
+      "start_window": 16,
+      "observed_alert_windows": 8,
+      "peak_feature": 55,
+      "end_window": 23,
+      "end_reason": "recovered"
+    }
+  ]
+}
